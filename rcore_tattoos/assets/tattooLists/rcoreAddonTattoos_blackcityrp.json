@@ -1,0 +1,74 @@
+[{"price":10000000,"zone":"ZONE_TORSO","name":"Logo BlackCityRP","hashMale":"logo_M","hashFemale":"logo_F","collection":"rcore_overlays_blackcityrp"},
+{
+    "price": 11111200,
+    "zone": "ZONE_RIGHT_ARM",
+    "name": "vendigo",
+    "hashMale": "vendigo_M",
+    "hashFemale": "",
+    "collection": "rcore_overlays_blackcityrp"
+},
+{
+    "price": 3000,
+    "zone": "ZONE_RIGHT_ARM",
+    "name": "vendigo2",
+    "hashMale": "vendigo2_M",
+    "hashFemale": "",
+    "collection": "rcore_overlays_blackcityrp"
+},
+{
+    "price": 3000,
+    "zone": "ZONE_LEFT_ARM",
+    "name": "serpent",
+    "hashMale": "serpent_M",
+    "hashFemale": "serpent_F",
+    "collection": "rcore_overlays_blackcityrp"
+},
+{
+    "price": 3000,
+    "zone": "ZONE_RIGHT_ARM",
+    "name": "serpent2",
+    "hashMale": "serpent2_M",
+    "hashFemale": "serpent2_F",
+    "collection": "rcore_overlays_blackcityrp"
+},
+{
+    "price": 3200,
+    "zone": "ZONE_TORSO",
+    "name": "spartan",
+    "hashMale": "spartan_M",
+    "hashFemale": "",
+    "collection": "rcore_overlays_blackcityrp"
+},
+{
+    "price": 2200,
+    "zone": "ZONE_TORSO",
+    "name": "kregi",
+    "hashMale": "kregi_M",
+    "hashFemale": "",
+    "collection": "rcore_overlays_blackcityrp"
+},
+{
+    "price": 3200,
+    "zone": "ZONE_TORSO",
+    "name": "spartan2",
+    "hashMale": "spartan2_M",
+    "hashFemale": "",
+    "collection": "rcore_overlays_blackcityrp"
+},
+{
+    "price": 3200,
+    "zone": "ZONE_TORSO",
+    "name": "jedynka",
+    "hashMale": "jedynka_M",
+    "hashFemale": "",
+    "collection": "rcore_overlays_blackcityrp"
+},
+{
+    "price": 3200,
+    "zone": "ZONE_TORSO",
+    "name": "gremium",
+    "hashMale": "gremium_M",
+    "hashFemale": "gremium_F",
+    "collection": "rcore_overlays_blackcityrp"
+}
+]

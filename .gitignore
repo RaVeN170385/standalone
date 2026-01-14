@@ -1,0 +1,61 @@
+# ===============================
+# CACHE / LOGI
+# ===============================
+cache/
+logs/
+crashes/
+*.log
+
+# ===============================
+# SECRETS / ENV
+# ===============================
+.env
+.env.*
+*.key
+config.local.lua
+config_secret.lua
+
+# ===============================
+# NODE / NUI (jeśli używasz)
+# ===============================
+node_modules/
+dist/
+build/
+*.map
+
+# ===============================
+# OS / EDYTORY
+# ===============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===============================
+# ARCHIWA / TEMP
+# ===============================
+*.zip
+*.rar
+*.7z
+*.tmp
+*.bak
+
+# ===============================
+# DATABASE DUMPY
+# ===============================
+*.sql
+*.sqlite
+*.db
+
+# ===============================
+# NIE IGNORUJ KODU
+# ===============================
+!*.lua
+!*.json
+!*.js
+!*.css
+!*.html
+!fxmanifest.lua
+!__resource.lua
+!README.md
+!readme.md
