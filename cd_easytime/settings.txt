@@ -1,0 +1,1 @@
+{"tsunami":false,"timemethod":"game","freeze":false,"weathermethod":"game","hours":10,"instanttime":true,"instantweather":true,"blackout":false,"mins":19,"dynamic":false,"weather":"CLEARING"}
